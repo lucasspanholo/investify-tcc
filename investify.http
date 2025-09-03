@@ -1,0 +1,6 @@
+@investify_HostAddress = http://localhost:5296
+
+GET {{investify_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
