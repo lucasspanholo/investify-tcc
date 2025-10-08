@@ -11,6 +11,6 @@ public class AppDbContext : DbContext
     }
     
     DbSet<User> Users { get; set; }
-    DbSet<Idea> Ideas { get; set; }
+    DbSet<Startup> Ideas { get; set; }
     DbSet<Proposal> Proposals { get; set; }
 }
