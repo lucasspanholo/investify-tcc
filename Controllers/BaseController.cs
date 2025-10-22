@@ -5,7 +5,7 @@ namespace investify.Controllers;
 
 public abstract class BaseController : ControllerBase
 {
-    private readonly AppDbContext _context;
+    protected readonly AppDbContext _context;
     public BaseController(AppDbContext context)
     {
         _context = context;
@@ -13,6 +13,6 @@ public abstract class BaseController : ControllerBase
 
     protected BaseController()
     {
-        throw new NotImplementedException();
+        // Allow DI to inject via derived constructors without throwing
     }
 }

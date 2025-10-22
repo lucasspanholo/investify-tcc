@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "n0e21WV61hU=",
+  "dgSpecHash": "nZFXhNoMsWk=",
   "success": true,
   "projectFilePath": "/Users/lucas/Desktop/faculdade/tcc/investify/investify/investify.csproj",
   "expectedPackageFiles": [
@@ -21,6 +21,7 @@
     "/Users/lucas/.nuget/packages/microsoft.entityframeworkcore.abstractions/9.0.8/microsoft.entityframeworkcore.abstractions.9.0.8.nupkg.sha512",
     "/Users/lucas/.nuget/packages/microsoft.entityframeworkcore.analyzers/9.0.8/microsoft.entityframeworkcore.analyzers.9.0.8.nupkg.sha512",
     "/Users/lucas/.nuget/packages/microsoft.entityframeworkcore.design/9.0.4/microsoft.entityframeworkcore.design.9.0.4.nupkg.sha512",
+    "/Users/lucas/.nuget/packages/microsoft.entityframeworkcore.inmemory/9.0.8/microsoft.entityframeworkcore.inmemory.9.0.8.nupkg.sha512",
     "/Users/lucas/.nuget/packages/microsoft.entityframeworkcore.relational/9.0.4/microsoft.entityframeworkcore.relational.9.0.4.nupkg.sha512",
     "/Users/lucas/.nuget/packages/microsoft.extensions.apidescription.server/8.0.0/microsoft.extensions.apidescription.server.8.0.0.nupkg.sha512",
     "/Users/lucas/.nuget/packages/microsoft.extensions.caching.abstractions/9.0.8/microsoft.extensions.caching.abstractions.9.0.8.nupkg.sha512",

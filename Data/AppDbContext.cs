@@ -10,7 +10,7 @@ public class AppDbContext : DbContext
         
     }
     
-    DbSet<User> Users { get; set; }
-    DbSet<Startup> Ideas { get; set; }
-    DbSet<Proposal> Proposals { get; set; }
+    public DbSet<User> Users { get; set; }
+    public DbSet<Startup> Ideas { get; set; }
+    public DbSet<Proposal> Proposals { get; set; }
 }

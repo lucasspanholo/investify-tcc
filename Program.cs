@@ -53,7 +53,17 @@ builder.Services.AddSwaggerGen(options =>
 
 // Database Context
 builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
+{
+    var useInMemory = Environment.GetEnvironmentVariable("USE_INMEMORY_DB") == "true";
+    if (useInMemory)
+    {
+        options.UseInMemoryDatabase("InvestifyDev");
+    }
+    else
+    {
+        options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection"));
+    }
+});
 
 // JWT Authentication Configuration
 var jwtSettings = builder.Configuration.GetSection("JwtSettings");

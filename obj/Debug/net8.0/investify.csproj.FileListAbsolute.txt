@@ -144,3 +144,4 @@
 /Users/lucas/Desktop/faculdade/tcc/investify/investify/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
 /Users/lucas/Desktop/faculdade/tcc/investify/investify/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
 /Users/lucas/Desktop/faculdade/tcc/investify/investify/bin/Debug/net8.0/Swashbuckle.AspNetCore.Annotations.dll
+/Users/lucas/Desktop/faculdade/tcc/investify/investify/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.InMemory.dll
